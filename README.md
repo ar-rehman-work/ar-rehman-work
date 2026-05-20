@@ -8,9 +8,10 @@ Senior Software Engineer focused on full-stack development, distributed systems,
 
 ## Tech Stack
 - Frontend: React, Next.js, Tailwind CSS, SCSS  
-- Backend: Ruby on Rails, Ruby, Python, Node.js  
+- Backend: Ruby on Rails, Ruby, Python, Node.js , Redis
 - Databases: MongoDB, MySQL, PostgreSQL  
-- Tools: Git, Docker, Jenkins  
+- Tools: Git, Docker, Jenkins
+- Architecturs: REST APIs,
 
 ## Portfolio
 https://ar-rehman-work.github.io
