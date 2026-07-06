@@ -19,6 +19,7 @@ https://ar-rehman-work.github.io
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/ar-rehman-work/  
 - Email: ar.rehman.work@gmail.com
+- Portfolio: https://ar-rehman-work.github.io/
 
 ## Certifications
 - Microsoft Azure Data Science Associate (DP-100) — Corvit  
