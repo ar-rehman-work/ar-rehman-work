@@ -2,7 +2,7 @@
 
 ### Senior Software Engineer | Python, Django, FastAPI, Ruby on Rails | React.js | AI & SaaS Engineering
 
-I'm a **Senior Software Engineer with 5+ years of experience** designing, developing, and deploying scalable web applications, SaaS platforms, backend systems, and API-driven products.
+I'm a **Senior Software Engineer** designing, developing, and deploying scalable web applications, SaaS platforms, backend systems, and API-driven products.
 
 I specialize in backend engineering and full-stack development, with hands-on experience across Python, Ruby on Rails, JavaScript, and modern frontend technologies. I enjoy solving complex engineering problems, designing maintainable architectures, optimizing application performance, and building reliable production systems.
 
@@ -18,8 +18,6 @@ I'm also passionate about integrating AI and Large Language Models (LLMs) into p
 - **Performance & Scalability:** Improve application performance through caching, asynchronous processing, background jobs, and database optimization.
 - **DevOps & Deployment:** Containerize applications, configure Linux servers, automate deployment workflows, and manage production environments.
 - **Software Quality:** Write maintainable, testable code and apply engineering principles such as SOLID, DRY, and separation of concerns.
-
----
 
 ## 🛠️ Technical Skills
 
