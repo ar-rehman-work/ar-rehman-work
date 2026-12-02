@@ -71,8 +71,6 @@ I'm also passionate about integrating AI and Large Language Models (LLMs) into p
 - Test-Driven Development Fundamentals
 - Code Reviews and Debugging
 
----
-
 ## 💻 Featured Projects
 
 ### URL Shortener — Full-Stack SaaS Application
@@ -92,15 +90,11 @@ Key engineering work:
 🌐 [Live Application](https://url-shortner-anh.pages.dev/)  
 📂 [GitHub Repository](https://github.com/ar-rehman-work/url_shortner)
 
----
-
 ## 🏅 Certifications
 
 - Microsoft Azure Data Scientist Associate (DP-100) — Corvit
 - Docker Certified Associate — Corvit
 - Python Certification — Corvit
-
----
 
 ## 🌐 Portfolio & Professional Links
 
@@ -110,8 +104,6 @@ Key engineering work:
 - **GitHub:** https://github.com/ar-rehman-work
 - **Email:** ar.rehman.work@gmail.com
 
----
-
 ## 📈 What I'm Interested In
 
 - Building scalable SaaS products and distributed backend systems.
@@ -120,8 +112,6 @@ Key engineering work:
 - AI-powered applications, LLMs, and intelligent automation.
 - Cloud infrastructure, DevOps, and production engineering.
 - System design, software architecture, and performance optimization.
-
----
 
 ### 🤝 Let's Connect!
 
